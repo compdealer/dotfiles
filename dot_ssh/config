@@ -20,3 +20,7 @@
    Host altar
        HostName 192.168.100.44
        User ALTAR\docto
+   Host aeza
+       HostName 213.165.46.147
+       User root
+       LocalForward 8505 localhost:8505
