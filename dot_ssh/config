@@ -24,3 +24,7 @@
        HostName 213.165.46.147
        User root
        LocalForward 8505 localhost:8505
+   Host hbrr
+       HostName 77.90.0.88
+       User root
+       LocalForward 8505 localhost:8505
