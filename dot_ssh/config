@@ -11,7 +11,7 @@
        HostName 192.168.200.79
        User eugene
    Host vdsina
-       HostName 212.34.137.115
+       HostName 195.26.224.164
        LocalForward 8505 localhost:8505
        User root
    Host testaz
