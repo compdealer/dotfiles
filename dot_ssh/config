@@ -31,4 +31,4 @@
    Host ifw
        HostName 192.209.62.179
        User root
-       LocalForward 8505 localhost:8000
+       LocalForward 8505 localhost:8505
