@@ -12,7 +12,6 @@
        User eugene
    Host vdsina
        HostName 195.26.224.164
-       LocalForward 8505 localhost:8505
        User root
    Host testaz
        HostName v698551.hosted-by-vdsina.com
@@ -23,12 +22,9 @@
    Host aeza
        HostName 213.165.46.147
        User root
-       LocalForward 8505 localhost:8505
    Host hbrr
        HostName 77.90.0.88
        User root
-       LocalForward 8505 localhost:8505
    Host ifw
        HostName 192.209.62.179
        User root
-       LocalForward 8505 localhost:8505
